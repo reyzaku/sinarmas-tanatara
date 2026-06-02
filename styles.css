@@ -701,10 +701,18 @@ ul { list-style: none; }
 }
 
 .ig-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  flex-direction: row;
   gap: 16px;
-  align-items: start;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 8px;
+}
+
+.ig-grid .instagram-media {
+  flex: 0 0 320px;
+  scroll-snap-align: start;
 }
 
 /* ============================================
@@ -795,9 +803,6 @@ ul { list-style: none; }
 }
 
 .ig-grid .instagram-media {
-  width: 100% !important;
-  min-width: 0 !important;
-  max-width: 100% !important;
   margin: 0 !important;
   border: none !important;
   box-shadow: none !important;
@@ -1322,7 +1327,6 @@ ul { list-style: none; }
   }
 
   .ig-grid {
-    grid-template-columns: repeat(2, 1fr);
     gap: 12px;
   }
 
@@ -1611,8 +1615,11 @@ ul { list-style: none; }
   }
 
   .ig-grid {
-    grid-template-columns: 1fr 1fr;
     gap: 8px;
+  }
+
+  .ig-grid .instagram-media {
+    flex: 0 0 260px;
   }
 
   .slider-btn {
