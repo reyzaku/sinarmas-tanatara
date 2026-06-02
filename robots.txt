@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/*.jpg$
+
+Sitemap: https://tanatara.sinarmasland.com/sitemap.xml

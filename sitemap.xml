@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://tanatara.sinarmasland.com/</loc>
+    <lastmod>2026-04-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://tanatara.sinarmasland.com/assets/hero-bg.webp</image:loc>
+      <image:title>Tanatara BSD City - Hero</image:title>
+      <image:caption>Tanatara Business Avenue — BSD City's premier commercial destination by Sinarmas Land</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tanatara.sinarmasland.com/assets/about-img.webp</image:loc>
+      <image:title>Tanatara Building BSD City</image:title>
+      <image:caption>Ruko komersial premium Tanatara di BSD City oleh Sinarmas Land</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tanatara.sinarmasland.com/assets/gallery-1.webp</image:loc>
+      <image:title>Tanatara Gallery View 1</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tanatara.sinarmasland.com/assets/gallery-2.webp</image:loc>
+      <image:title>Tanatara Gallery View 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tanatara.sinarmasland.com/assets/gallery-3.webp</image:loc>
+      <image:title>Tanatara Gallery View 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tanatara.sinarmasland.com/assets/gallery-4.webp</image:loc>
+      <image:title>Tanatara Gallery View 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tanatara.sinarmasland.com/assets/gallery-5.webp</image:loc>
+      <image:title>Tanatara Gallery View 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://tanatara.sinarmasland.com/assets/gallery-6.webp</image:loc>
+      <image:title>Tanatara Gallery View 6</image:title>
+    </image:image>
+  </url>
+</urlset>
