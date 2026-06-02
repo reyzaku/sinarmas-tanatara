@@ -1305,6 +1305,10 @@ ul { list-style: none; }
     min-height: 0;
   }
 
+  .about-image .slider-wrapper {
+    min-height: 0;
+  }
+
   .about-text h2 {
     font-size: 36px;
   }
@@ -1537,6 +1541,10 @@ ul { list-style: none; }
 
   .about-image {
     height: 381px;
+  }
+
+  .about-image .slider-wrapper {
+    min-height: 0;
   }
 
   .about-logo {
