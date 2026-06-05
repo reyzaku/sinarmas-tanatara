@@ -216,6 +216,10 @@ ul { list-style: none; }
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
 }
 
 .nav-icon-btn img {
@@ -1255,6 +1259,9 @@ ul { list-style: none; }
   z-index: 999;
   transition: transform 0.3s, box-shadow 0.3s;
   animation: pulse-wa 2s infinite;
+  border: none;
+  padding: 0;
+  cursor: pointer;
 }
 
 .floating-whatsapp img {

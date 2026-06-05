@@ -480,6 +480,15 @@ document.addEventListener('DOMContentLoaded', () => {
   closeBtn.addEventListener('click', closeModal);
   modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
 
+  // --- Manual open triggers (navbar + floating buttons) ---
+  document.querySelectorAll('[data-open-quiz]').forEach(trigger => {
+    trigger.addEventListener('click', () => {
+      dismissed = false;        // allow re-opening after a prior dismissal
+      showStep(1);              // restart the flow from the first question
+      openModal();
+    });
+  });
+
   // --- Trigger 600ms after page load ---
   setTimeout(openModal, 600);
 })();
